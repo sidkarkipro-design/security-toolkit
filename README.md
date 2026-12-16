@@ -1,0 +1,23 @@
+# security-toolkit
+
+A growing collection of small tools I use (and build) for recon, enumeration and
+bug bounty work. One folder per tool, mostly Python and Bash, stdlib-first so
+they run anywhere without a `pip install` marathon.
+
+New tools get added regularly. Each one has its own README with usage and notes.
+
+## Tools
+
+| Tool | Category | Description |
+|---|---|---|
+| [cors-probe](./cors-probe) | Web / misconfig | Tests endpoints for CORS misconfigurations (origin reflection, null, regex bypasses) |
+
+## Disclaimer
+
+Everything here is for **authorized security testing and education only**.
+Only run these tools against systems you own or have explicit written permission
+to test. I'm not responsible for misuse.
+
+## License
+
+MIT
