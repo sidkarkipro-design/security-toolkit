@@ -11,6 +11,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | Tool | Category | Description |
 |---|---|---|
 | [cors-probe](./cors-probe) | Web / misconfig | Tests endpoints for CORS misconfigurations (origin reflection, null, regex bypasses) |
+| [js-endpoint-miner](./js-endpoint-miner) | JS analysis | Extracts endpoints, URLs, source maps and leaked secrets from JavaScript bundles |
 
 ## Disclaimer
 
