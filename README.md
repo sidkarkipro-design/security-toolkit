@@ -12,6 +12,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 |---|---|---|
 | [cors-probe](./cors-probe) | Web / misconfig | Tests endpoints for CORS misconfigurations (origin reflection, null, regex bypasses) |
 | [js-endpoint-miner](./js-endpoint-miner) | JS analysis | Extracts endpoints, URLs, source maps and leaked secrets from JavaScript bundles |
+| [takeover-check](./takeover-check) | Subdomain / DNS | Finds subdomain takeover candidates: dangling CNAMEs and unclaimed-service fingerprints |
 
 ## Disclaimer
 
