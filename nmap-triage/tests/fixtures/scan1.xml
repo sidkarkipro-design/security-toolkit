@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<nmaprun scanner="nmap" args="nmap -sV -sC -oX scan1.xml 10.0.0.0/24">
+<host><status state="up"/><address addr="10.0.0.5" addrtype="ipv4"/>
+<hostnames><hostname name="files.lab.local" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="21"><state state="open"/><service name="ftp" product="vsftpd" version="3.0.3"/>
+<script id="ftp-anon" output="Anonymous FTP login allowed (FTP code 230)"/></port>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="8.9p1"/></port>
+<port protocol="tcp" portid="445"><state state="open"/><service name="microsoft-ds"/></port>
+<port protocol="tcp" portid="8081"><state state="closed"/><service name="blackice-icecap"/></port>
+</ports>
+<hostscript><script id="smb2-security-mode" output="3:1:1: Message signing enabled but not required"/></hostscript>
+</host>
+<host><status state="up"/><address addr="10.0.0.12" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="443"><state state="open"/><service name="http" tunnel="ssl" product="nginx"/></port>
+<port protocol="tcp" portid="6379"><state state="open"/><service name="redis" product="Redis key-value store" version="6.0.16"/></port>
+<port protocol="tcp" portid="9999"><state state="open"/><service name="abyss"/></port>
+</ports></host>
+<host><status state="down"/><address addr="10.0.0.99" addrtype="ipv4"/></host>
+</nmaprun>

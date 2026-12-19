@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<nmaprun scanner="nmap">
+<host><status state="up"/><address addr="10.0.0.5" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh"/></port>
+<port protocol="tcp" portid="23"><state state="open"/><service name="telnet"/></port>
+</ports></host>
+</nmaprun>
