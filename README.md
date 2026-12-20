@@ -14,6 +14,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [js-endpoint-miner](./js-endpoint-miner) | JS analysis | Extracts endpoints, URLs, source maps and leaked secrets from JavaScript bundles |
 | [takeover-check](./takeover-check) | Subdomain / DNS | Finds subdomain takeover candidates: dangling CNAMEs and unclaimed-service fingerprints |
 | [nmap-triage](./nmap-triage) | Parsers / triage | Turns Nmap XML into a prioritized report (text, Markdown, CSV, JSON) and diffs two scans |
+| [openapi-recon](./openapi-recon) | API testing | Maps an OpenAPI/Swagger spec to a ranked attack surface: no-auth ops, IDOR/SSRF/mass-assignment hints, unauthenticated probing |
 
 ## Disclaimer
 

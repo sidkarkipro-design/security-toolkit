@@ -1,0 +1,13 @@
+{
+  "swagger": "2.0",
+  "info": {"title": "Legacy", "version": "1"},
+  "host": "legacy.example.com",
+  "basePath": "/v1",
+  "schemes": ["https"],
+  "paths": {
+    "/files/download": {"get": {"parameters": [{"name": "filename", "in": "query"}]}},
+    "/orders": {"post": {"security": [{"api_key": []}],
+      "parameters": [{"name": "body", "in": "body", "schema": {"$ref": "#/definitions/Order"}}]}}
+  },
+  "definitions": {"Order": {"type": "object", "properties": {"orderId": {"type": "integer"}, "isAdmin": {"type": "boolean"}}}}
+}

@@ -1,0 +1,34 @@
+{
+  "openapi": "3.0.1",
+  "info": {"title": "Shop API", "version": "2.1"},
+  "servers": [{"url": "http://127.0.0.1:{port}/api", "variables": {"port": {"default": "8080"}}}],
+  "security": [{"bearerAuth": []}],
+  "paths": {
+    "/health": {"get": {"summary": "health", "security": []}},
+    "/users/{userId}": {
+      "parameters": [{"$ref": "#/components/parameters/UserId"}],
+      "get": {"summary": "get user"},
+      "patch": {"summary": "update user",
+        "requestBody": {"content": {"application/json": {"schema": {"$ref": "#/components/schemas/UserUpdate"}}}}}
+    },
+    "/admin/export": {"get": {"summary": "export everything",
+      "parameters": [{"name": "format", "in": "query"}]}},
+    "/fetch": {"post": {"summary": "fetch preview", "security": [{}, {"apiKey": []}],
+      "parameters": [{"name": "webhookUrl", "in": "query", "required": true}]}},
+    "/login": {"get": {"summary": "login", "security": [],
+      "parameters": [{"name": "redirect_uri", "in": "query"}]}},
+    "/search": {"get": {"summary": "search", "deprecated": true,
+      "parameters": [{"name": "q", "in": "query", "required": true}]}}
+  },
+  "components": {
+    "parameters": {"UserId": {"name": "userId", "in": "path", "required": true}},
+    "schemas": {
+      "UserUpdate": {"allOf": [
+        {"type": "object", "properties": {"email": {"type": "string"}}},
+        {"type": "object", "properties": {"role": {"type": "string"},
+          "profile": {"type": "object", "properties": {"avatarUrl": {"type": "string"}}}}}
+      ]}
+    },
+    "securitySchemes": {"bearerAuth": {"type": "http", "scheme": "bearer"}}
+  }
+}
