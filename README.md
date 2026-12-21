@@ -15,6 +15,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [takeover-check](./takeover-check) | Subdomain / DNS | Finds subdomain takeover candidates: dangling CNAMEs and unclaimed-service fingerprints |
 | [nmap-triage](./nmap-triage) | Parsers / triage | Turns Nmap XML into a prioritized report (text, Markdown, CSV, JSON) and diffs two scans |
 | [openapi-recon](./openapi-recon) | API testing | Maps an OpenAPI/Swagger spec to a ranked attack surface: no-auth ops, IDOR/SSRF/mass-assignment hints, unauthenticated probing |
+| [url-sift](./url-sift) | Wordlists / URL triage | Collapses gau/wayback URL dumps into unique patterns, tags redirect/LFI/IDOR/XSS params, exports param and path wordlists |
 
 ## Disclaimer
 

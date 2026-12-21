@@ -1,0 +1,21 @@
+# sample gau/wayback-style output
+https://shop.example.com/product/1001?ref=home
+https://shop.example.com/product/1002?ref=footer
+http://shop.example.com/product/1003?ref=x
+https://shop.example.com/product/1003
+https://shop.example.com/static/logo.png
+https://shop.example.com/fonts/inter.woff2
+https://shop.example.com/login?next=/account&lang=en
+https://shop.example.com/login?lang=de&next=/cart
+https://api.example.com/v1/users/3f2b9c1e-8a4d-4e2f-9b1a-0c3d5e7f9a11/orders
+https://api.example.com/v1/users/a1b2c3d4-0000-4e2f-9b1a-0c3d5e7f9a11/orders
+https://api.example.com/v1/files?path=report.pdf
+https://api.example.com/v1/search?q=shoes
+https://api.example.com/admin/ping?ip=127.0.0.1&debug=1
+https://cdn.example.com/build/5d41402abc4b2a76b9719d911017c592/app.js
+https://cdn.example.com/build/7d793037a0760186574b0282f2f435e7/app.js
+https://evil.other.com/redirect?url=https://example.com
+https://notexample.com/page?id=1
+not a url
+ftp://shop.example.com/file
+https://shop.example.com:8443/internal/report/2024-01-31?account_id=55
