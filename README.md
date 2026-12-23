@@ -17,6 +17,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [openapi-recon](./openapi-recon) | API testing | Maps an OpenAPI/Swagger spec to a ranked attack surface: no-auth ops, IDOR/SSRF/mass-assignment hints, unauthenticated probing |
 | [url-sift](./url-sift) | Wordlists / URL triage | Collapses gau/wayback URL dumps into unique patterns, tags redirect/LFI/IDOR/XSS params, exports param and path wordlists |
 | [csp-lint](./csp-lint) | Web / headers | Reviews Content-Security-Policy headers and meta tags, and explains weak or ignored directives |
+| [cert-watch](./cert-watch) | TLS / monitoring | Warns about TLS certificates that are expired, rejected or about to expire |
 
 ## Disclaimer
 
