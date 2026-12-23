@@ -25,6 +25,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [dockerfile-lint](./dockerfile-lint) | Containers / CI | Finds secrets, unpinned images, root users and unsafe downloads in Dockerfiles |
 | [file-integrity](./file-integrity) | Blue team / forensics | Records SHA-256 hashes of a folder and reports added, modified and removed files |
 | [compose-lint](./compose-lint) | Containers | Finds host access, exposed databases and plain secrets in Docker Compose projects |
+| [workflow-lint](./workflow-lint) | CI/CD | Finds script injection, unpinned actions and broad permissions in GitHub Actions workflows |
 
 ## Disclaimer
 
