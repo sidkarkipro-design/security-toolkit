@@ -20,6 +20,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [cert-watch](./cert-watch) | TLS / monitoring | Warns about TLS certificates that are expired, rejected or about to expire |
 | [sectxt-check](./sectxt-check) | Web / disclosure | Validates security.txt files against RFC 9116 |
 | [scope-guard](./scope-guard) | Scope / safety | Filters target lists down to what the scope file allows, exclusions always win |
+| [authlog-triage](./authlog-triage) | Blue team / logs | Summarises SSH logins in auth.log and flags successful logins after brute force |
 
 ## Disclaimer
 
