@@ -27,6 +27,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [compose-lint](./compose-lint) | Containers | Finds host access, exposed databases and plain secrets in Docker Compose projects |
 | [workflow-lint](./workflow-lint) | CI/CD | Finds script injection, unpinned actions and broad permissions in GitHub Actions workflows |
 | [sshd-lint](./sshd-lint) | Hardening | Reviews sshd_config or sshd -T output for weak settings, including Match blocks |
+| [ldif-triage](./ldif-triage) | Active Directory | Finds roastable accounts, risky delegation, readable passwords and weak policy in ldapsearch dumps, offline |
 
 ## Disclaimer
 

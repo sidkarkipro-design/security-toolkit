@@ -1,0 +1,138 @@
+# extended LDIF
+#
+# LDAPv3
+
+dn: DC=lab,DC=local
+objectClass: top
+objectClass: domainDNS
+ms-DS-MachineAccountQuota: 10
+lockoutThreshold: 0
+minPwdLength: 7
+pwdProperties: 1
+
+# Alice, lab.local
+dn: CN=Alice,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: alice
+userAccountControl: 512
+pwdLastSet: 134352864000000000
+description: Password never expires, ask IT
+
+# Bob, lab.local
+dn: CN=Bob,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: bob
+userAccountControl: 4194816
+pwdLastSet: 134352864000000000
+
+# Old Bob, lab.local
+dn: CN=Old Bob,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: oldbob
+userAccountControl: 4194818
+pwdLastSet: 134352864000000000
+
+# svc sql, lab.local
+dn: CN=svc sql,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: svc_sql
+userAccountControl: 66048
+pwdLastSet: 131958720000000000
+adminCount: 1
+servicePrincipalName: MSSQLSvc/sql01.lab.local:1433
+servicePrincipalName: MSSQLSvc/sql01.lab.
+ local
+
+# svc web, lab.local
+dn: CN=svc web,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: svc_web
+userAccountControl: 512
+pwdLastSet: 134352864000000000
+servicePrincipalName: HTTP/web.lab.local
+msDS-SupportedEncryptionTypes: 24
+
+# Printer, lab.local
+dn: CN=Printer,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: printer
+userAccountControl: 544
+pwdLastSet: 134352864000000000
+description:: RHJ1Y2tlciBmw7xyIDIuIE9HLCBwd2Q6IFdpbnRlcjIwMjYh
+
+# krbtgt, lab.local
+dn: CN=krbtgt,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+sAMAccountName: krbtgt
+userAccountControl: 514
+pwdLastSet: 132223104000000000
+servicePrincipalName: kadmin/changepw
+adminCount: 1
+
+# DC01, lab.local
+dn: CN=DC01,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+sAMAccountName: DC01$
+userAccountControl: 532480
+pwdLastSet: 134352864000000000
+operatingSystem: Windows Server 2022 Standard
+servicePrincipalName: HOST/DC01
+
+# APP01, lab.local
+dn: CN=APP01,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+sAMAccountName: APP01$
+userAccountControl: 528384
+pwdLastSet: 134352864000000000
+operatingSystem: Windows Server 2012 R2 Standard
+servicePrincipalName: HOST/APP01
+
+# WEB01, lab.local
+dn: CN=WEB01,DC=lab,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+sAMAccountName: WEB01$
+userAccountControl: 16781312
+pwdLastSet: 134352864000000000
+operatingSystem: Windows Server 2019 Standard
+msDS-AllowedToDelegateTo: cifs/fs01.lab.local
+ms-Mcs-AdmPwd: Fake-LAPS-1
+
+# search reference
+ref: ldap://ForestDnsZones.lab.local/DC=ForestDnsZones,DC=lab,DC=local
+
+# search result
+search: 2
+result: 4 Size limit exceeded
