@@ -21,6 +21,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [sectxt-check](./sectxt-check) | Web / disclosure | Validates security.txt files against RFC 9116 |
 | [scope-guard](./scope-guard) | Scope / safety | Filters target lists down to what the scope file allows, exclusions always win |
 | [authlog-triage](./authlog-triage) | Blue team / logs | Summarises SSH logins in auth.log and flags successful logins after brute force |
+| [mail-auth-check](./mail-auth-check) | Mail / DNS | Reviews SPF and DMARC records and explains what is weak |
 
 ## Disclaimer
 
