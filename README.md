@@ -19,6 +19,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [csp-lint](./csp-lint) | Web / headers | Reviews Content-Security-Policy headers and meta tags, and explains weak or ignored directives |
 | [cert-watch](./cert-watch) | TLS / monitoring | Warns about TLS certificates that are expired, rejected or about to expire |
 | [sectxt-check](./sectxt-check) | Web / disclosure | Validates security.txt files against RFC 9116 |
+| [scope-guard](./scope-guard) | Scope / safety | Filters target lists down to what the scope file allows, exclusions always win |
 
 ## Disclaimer
 
