@@ -18,6 +18,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [url-sift](./url-sift) | Wordlists / URL triage | Collapses gau/wayback URL dumps into unique patterns, tags redirect/LFI/IDOR/XSS params, exports param and path wordlists |
 | [csp-lint](./csp-lint) | Web / headers | Reviews Content-Security-Policy headers and meta tags, and explains weak or ignored directives |
 | [cert-watch](./cert-watch) | TLS / monitoring | Warns about TLS certificates that are expired, rejected or about to expire |
+| [sectxt-check](./sectxt-check) | Web / disclosure | Validates security.txt files against RFC 9116 |
 
 ## Disclaimer
 
