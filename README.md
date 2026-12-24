@@ -28,6 +28,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [workflow-lint](./workflow-lint) | CI/CD | Finds script injection, unpinned actions and broad permissions in GitHub Actions workflows |
 | [sshd-lint](./sshd-lint) | Hardening | Reviews sshd_config or sshd -T output for weak settings, including Match blocks |
 | [ldif-triage](./ldif-triage) | Active Directory | Finds roastable accounts, risky delegation, readable passwords and weak policy in ldapsearch dumps, offline |
+| [har-redact](./har-redact) | Reporting | Removes cookies, tokens and passwords from HAR files before you attach them to a report |
 
 ## Disclaimer
 
