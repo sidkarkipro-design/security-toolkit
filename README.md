@@ -29,6 +29,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [sshd-lint](./sshd-lint) | Hardening | Reviews sshd_config or sshd -T output for weak settings, including Match blocks |
 | [ldif-triage](./ldif-triage) | Active Directory | Finds roastable accounts, risky delegation, readable passwords and weak policy in ldapsearch dumps, offline |
 | [har-redact](./har-redact) | Reporting | Removes cookies, tokens and passwords from HAR files before you attach them to a report |
+| [id-triage](./id-triage) | Access control / IDOR | Identifies object ID formats, decodes embedded time, MAC and counters, and rates how guessable they are, offline |
 
 ## Disclaimer
 
