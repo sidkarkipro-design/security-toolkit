@@ -31,6 +31,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [har-redact](./har-redact) | Reporting | Removes cookies, tokens and passwords from HAR files before you attach them to a report |
 | [id-triage](./id-triage) | Access control / IDOR | Identifies object ID formats, decodes embedded time, MAC and counters, and rates how guessable they are, offline |
 | [cookie-lint](./cookie-lint) | Web / sessions | Reviews Set-Cookie headers, rates session cookies harder and flags cookies browsers will reject |
+| [report-lint](./report-lint) | Reporting | Checks a Markdown bug report for unredacted secrets, CVSS mismatches, missing sections and leftovers before you submit it |
 
 ## Disclaimer
 
