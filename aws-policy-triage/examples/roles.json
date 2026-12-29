@@ -1,0 +1,33 @@
+{
+  "Roles": [
+    {
+      "RoleName": "github-deploy",
+      "Arn": "arn:aws:iam::111122223333:role/github-deploy",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [{
+          "Effect": "Allow",
+          "Principal": {"Federated": "arn:aws:iam::111122223333:oidc-provider/token.actions.githubusercontent.com"},
+          "Action": "sts:AssumeRoleWithWebIdentity",
+          "Condition": {
+            "StringEquals": {"token.actions.githubusercontent.com:aud": "sts.amazonaws.com"},
+            "StringLike": {"token.actions.githubusercontent.com:sub": "repo:example-shop*"}
+          }
+        }]
+      }
+    },
+    {
+      "RoleName": "vendor-monitoring",
+      "Arn": "arn:aws:iam::111122223333:role/vendor-monitoring",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [{
+          "Sid": "Vendor",
+          "Effect": "Allow",
+          "Principal": {"AWS": "arn:aws:iam::444455556666:root"},
+          "Action": "sts:AssumeRole"
+        }]
+      }
+    }
+  ]
+}
