@@ -34,6 +34,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [report-lint](./report-lint) | Reporting | Checks a Markdown bug report for unredacted secrets, CVSS mismatches, missing sections and leftovers before you submit it |
 | [manifest-triage](./manifest-triage) | Mobile / Android | Finds exported components, weak permissions and deep links in a decoded AndroidManifest.xml and prints adb commands to test them |
 | [aws-policy-triage](./aws-policy-triage) | Cloud / AWS | Finds public access, weak role trust (GitHub OIDC, vendors) and privilege escalation in saved AWS policies, offline |
+| [graphql-map](./graphql-map) | API testing / GraphQL | Ranks operations in a GraphQL introspection result, lists every path to a type and writes the query for it |
 
 ## Disclaimer
 
