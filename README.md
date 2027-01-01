@@ -35,6 +35,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [manifest-triage](./manifest-triage) | Mobile / Android | Finds exported components, weak permissions and deep links in a decoded AndroidManifest.xml and prints adb commands to test them |
 | [aws-policy-triage](./aws-policy-triage) | Cloud / AWS | Finds public access, weak role trust (GitHub OIDC, vendors) and privilege escalation in saved AWS policies, offline |
 | [graphql-map](./graphql-map) | API testing / GraphQL | Ranks operations in a GraphQL introspection result, lists every path to a type and writes the query for it |
+| [oauth-lint](./oauth-lint) | Web / OAuth | Reviews OAuth/OIDC authorization URLs (also from HAR files) and discovery documents for weak PKCE, state, redirects and flows, offline |
 
 ## Disclaimer
 
