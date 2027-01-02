@@ -36,6 +36,7 @@ New tools get added regularly. Each one has its own README with usage and notes.
 | [aws-policy-triage](./aws-policy-triage) | Cloud / AWS | Finds public access, weak role trust (GitHub OIDC, vendors) and privilege escalation in saved AWS policies, offline |
 | [graphql-map](./graphql-map) | API testing / GraphQL | Ranks operations in a GraphQL introspection result, lists every path to a type and writes the query for it |
 | [oauth-lint](./oauth-lint) | Web / OAuth | Reviews OAuth/OIDC authorization URLs (also from HAR files) and discovery documents for weak PKCE, state, redirects and flows, offline |
+| [evidence-log](./evidence-log) | Reporting / evidence | Keeps a hash-chained log of what you tested with hashed proof files, verifies it and exports a Markdown timeline, offline |
 
 ## Disclaimer
 
